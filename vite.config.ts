@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/physics-lab/',
     plugins: [
       react(),
       tailwindcss(),
