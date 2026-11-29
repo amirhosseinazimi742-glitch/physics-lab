@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHYSICS LAB | آزمایشگاه دیجیتال فیزیک پایه دوازدهم</title>
+    <meta
+      name="description"
+      content="PHYSICS LAB (آزمایشگاه دیجیتال فیزیک): محیط تعاملی آموزش فیزیک ۳ پایه دوازدهم شامل درس‌نامه‌های ساختاریافته، شبیه‌سازهای سه‌بعدی، فرمول‌ها، محاسبه‌گرها و آزمون‌های هر شش فصل."
+    />
+    <meta property="og:title" content="PHYSICS LAB | آزمایشگاه دیجیتال فیزیک" />
+    <meta
+      property="og:description"
+      content="آموزش تعاملی و سه‌بعدی فیزیک پایه دوازدهم در شش فصل همراه با شبیه‌سازها، فرمول‌ها، ماشین‌حساب‌ها و آزمون‌های مفهومی."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('physics-lab-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved ? saved === 'dark' : prefersDark;
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#070B14] dark:text-slate-100 antialiased selection:bg-cyan-500/20 selection:text-cyan-700 dark:selection:text-cyan-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
