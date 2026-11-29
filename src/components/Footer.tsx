@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Atom } from 'lucide-react';
+import { Atom, Github, Mail } from 'lucide-react';
 import { CHAPTERS } from '../data/chapters';
 
 export function Footer() {
@@ -79,6 +79,24 @@ export function Footer() {
             <span>توسعه‌دهنده: <strong className="font-semibold text-slate-900 dark:text-slate-100">امیرحسین عظیمی</strong></span>
             <span aria-hidden="true">·</span>
             <span>راهنمای علمی: <strong className="font-semibold text-slate-900 dark:text-slate-100">استاد پرستار</strong></span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://github.com/amirhosseinazimi742-glitch/physics-lab"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-cyan-600 dark:hover:text-cyan-400"
+            >
+              <Github className="h-3.5 w-3.5" aria-hidden="true" />
+              GitHub Repository
+            </a>
+            <span aria-hidden="true">·</span>
+            <a
+              href="mailto:amirhosseinazimi742@gmail.com"
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-cyan-600 dark:hover:text-cyan-400"
+            >
+              <Mail className="h-3.5 w-3.5" aria-hidden="true" />
+              Email
+            </a>
           </div>
           <span>PHYSICS LAB · آزمایشگاه دیجیتال فیزیک</span>
         </div>
